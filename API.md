@@ -192,6 +192,22 @@ As: [MDN: Map.prototype.clear()](https://developer.mozilla.org/en-US/docs/Web/Ja
 
 As: [MDN: Map.prototype.forEach()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/forEach)
 
+### `values()`
+
+As: [MDN: Map.prototype.values()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/values)
+
+### `keys()`
+
+As: [MDN: Map.prototype.keys()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/keys)
+
+### `entries()`
+
+As: [MDN: Map.prototype.entries()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/entries)
+
+### `[@@iterator]()`
+
+As: [MDN: Map.prototype[@@iterator]()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/@@iterator)
+
 ### `map()`
 
 Almost like: [MDN: Array.prototype.map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
