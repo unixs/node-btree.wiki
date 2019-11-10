@@ -107,7 +107,83 @@ function* generator() {
 const btree = BTree.from(comparator, generator());
 ```
 
+## Public fields
+
+### `size`
+
+Tree nodes count.
+
+```js
+const btree = new BTree(comparator);
+ 
+btree.set("50", 50);
+btree.set("30", 30);
+btree.set("15", 150);
+
+btree.size
+// 3
+```
+
+### `height`
+
+Binary tree height.
+
+```js
+const btree = new BTree(comparator);
+ 
+btree.set("50", 50);
+btree.set("30", 30);
+btree.set("15", 150);
+
+btree.height
+// 2
+```
+
 ## Instance methods
+
+### `set()`
+
+As: [MDN: Map.prototype.set()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/set)
+
+```js
+const btree = new BTree(comparator);
+
+const key = "key-10";
+const value = { some: "data" };
+
+btree.set(key, value);
+```
+
+### `get()`
+
+As: [MDN: Map.prototype.get()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/get)
+
+```js
+const btree = new BTree(comparator);
+
+const key = "key-10";
+
+const value = btree.get(key);
+```
+
+### `has()`
+
+As: [MDN: Map.prototype.has()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/has)
+
+```js
+const btree = new BTree(comparator);
+ 
+btree.set("50", 50);
+btree.set("30", 30);
+ 
+btree.has("30");
+// true
+```
+
+### `delete()`
+### `clear()`
+### ``
+
 ### Iterations
 #### forEach like
 #### Iterators 😜
