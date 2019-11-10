@@ -181,9 +181,25 @@ btree.has("30");
 ```
 
 ### `delete()`
-### `clear()`
-### ``
 
-### Iterations
-#### forEach like
-#### Iterators 😜
+As: [MDN: Map.prototype.delete()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/delete)
+
+### `clear()`
+
+As: [MDN: Map.prototype.clear()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/clear)
+
+### `forEach()`
+
+As: [MDN: Map.prototype.forEach()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/forEach)
+
+### `map()`
+
+Almost like: [MDN: Array.prototype.map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+
+### `reduce()`
+
+Almost like: [MDN: Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
+
+### `filter()`
+
+Almost like: [MDN: Array.prototype.filter()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
