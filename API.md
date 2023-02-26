@@ -223,3 +223,92 @@ Almost like: [MDN: Array.prototype.reduce()](https://developer.mozilla.org/en-US
 ### `filter()`
 
 Almost like: [MDN: Array.prototype.filter()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+
+### `forEachReverse()`
+
+```js
+btree.forEachReverse((val, key, idx, reverseIdx) => {
+  // do something
+}, cbThis);
+```
+
+### `last()`
+__GLib >= 2.68 only__
+
+```js
+btree.last();
+// { key, value }
+```
+
+### `first()`
+__GLib >= 2.68 only__
+
+```js
+btree.first();
+// { key, value }
+```
+
+### `before()`
+__GLib >= 2.68 only__
+
+```js
+const btree = {
+  { key: 10, value: 100 }
+  { key: 30, value: 300 };
+  { key: 40, value: 400 };
+  { key: 45, value: 450 };
+  { key: 50, value: 500 };
+};
+
+btree.before(40);
+//  { key: 10, value: 100 }
+//  { key: 30, value: 300 };
+//  { key: 40, value: 400 };
+
+btree.before(40, true);
+//  { key: 10, value: 100 }
+//  { key: 30, value: 300 };
+```
+
+### `after()`
+__GLib >= 2.68 only__
+
+```js
+const btree = {
+  { key: 10, value: 100 }
+  { key: 30, value: 300 }
+  { key: 40, value: 400 }
+  { key: 45, value: 450 }
+  { key: 50, value: 500 }
+};
+
+btree.after(40);
+//  { key: 40, value: 400 };
+//  { key: 45, value: 450 };
+//  { key: 50, value: 500 };
+
+btree.after(40, true);
+//  { key: 45, value: 450 };
+//  { key: 50, value: 500 };
+```
+
+### `between()`
+__GLib >= 2.68 only__
+
+```js
+const btree = {
+  { key: 10, value: 100 }
+  { key: 30, value: 300 }
+  { key: 40, value: 400 }
+  { key: 45, value: 450 }
+  { key: 50, value: 500 }
+};
+
+btree.between(30, 40);
+//  { key: 30, value: 300 }
+//  { key: 40, value: 400 }
+//  { key: 45, value: 450 }
+
+btree.between(30, 40, true);
+//  { key: 40, value: 400 }
+```
