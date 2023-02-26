@@ -19,7 +19,7 @@ GLIB_VERSION..hasGTreeNode()
 
 ```
 
-## Constructor
+## `BTree` Constructor
 
 Takes one argument - comparator function.
 Should be like qsort() C function from libc:
