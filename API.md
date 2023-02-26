@@ -1,8 +1,24 @@
 ## Import module symbols
 ```js
-// Constructor function
-const { BTree } = require("node-btree");
+const { BTree, GLIB_VERSION } = require("node-btree");
 ```
+## `GLIB_VERSION`
+
+```js
+GLIB_VERSION.MAJOR
+// 2
+
+GLIB_VERSION.MINOR
+// 74
+
+GLIB_VERSION.PATCH
+// 2
+
+GLIB_VERSION..hasGTreeNode()
+// true if version of GLib > 2.68
+
+```
+
 ## Constructor
 
 Takes one argument - comparator function.
