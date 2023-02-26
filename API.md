@@ -284,6 +284,9 @@ btree.before(40);
 btree.before(40, true);
 //  { key: 10, value: 100 }
 //  { key: 30, value: 300 };
+
+btree.before(35); // 35 not exists
+// Exception
 ```
 
 ### `after()`
@@ -306,6 +309,9 @@ btree.after(40);
 btree.after(40, true);
 //  { key: 45, value: 450 };
 //  { key: 50, value: 500 };
+
+btree.after(35); // 35 not exists
+// Exception
 ```
 
 ### `between()`
@@ -320,11 +326,14 @@ const btree = {
   { key: 50, value: 500 }
 };
 
-btree.between(30, 40);
+btree.between(30, 45);
 //  { key: 30, value: 300 }
 //  { key: 40, value: 400 }
 //  { key: 45, value: 450 }
 
 btree.between(30, 40, true);
 //  { key: 40, value: 400 }
+
+btree.between(35, 45); // 35 or 45 not exists
+// Exception
 ```
