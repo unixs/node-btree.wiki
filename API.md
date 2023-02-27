@@ -331,9 +331,14 @@ btree.between(30, 45);
 //  { key: 40, value: 400 }
 //  { key: 45, value: 450 }
 
-btree.between(30, 40, true);
+btree.between(30, 45, true);
 //  { key: 40, value: 400 }
 
 btree.between(35, 45); // 35 or 45 not exists
 // Exception
+
+btree.between(45, 30); // 35 or 45 not exists
+//  { key: 30, value: 300 }
+//  { key: 40, value: 400 }
+//  { key: 45, value: 450 }
 ```
